@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.3](https://github.com/netnic0/ha-q-eau/compare/ha-q-eau-v0.4.2...ha-q-eau-v0.4.3) (2026-08-05)
+
+
+### Documentation
+
+* add MIT LICENSE file (fix HACS license check) ([#13](https://github.com/netnic0/ha-q-eau/issues/13)) ([58836c3](https://github.com/netnic0/ha-q-eau/commit/58836c3f80852626cad046e2096068f414baee11))
+
 ## [0.4.2](https://github.com/netnic0/ha-q-eau/compare/ha-q-eau-v0.4.1...ha-q-eau-v0.4.2) (2026-06-22)
 
 
